@@ -283,7 +283,7 @@ $defaultFolderName = bin2hex(random_bytes(16));
             <h3>Upload Content</h3>
             <form action="?current_dir=<?php echo urlencode($relativeDir); ?>" method="POST" enctype="multipart/form-data">
                 <input type="hidden" name="action" value="upload">
-                <input type="file" name="fileToUpload[]" webkitdirectory directory multiple required style="width: 100%; margin-bottom: 12px;">
+                <input type="file" name="fileToUpload[]" multiple required style="width: 100%; margin-bottom: 12px;">
                 <button type="submit" class="btn-primary">Upload Selected</button>
             </form>
         </div>
